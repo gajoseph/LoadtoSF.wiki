@@ -4,12 +4,14 @@ This steps involved are
 2) Data from Db2 luw will be copied using db2 Export 
 3) script will Connect to snowsql and copy the data over to snowfalke schema 
 **Sample script will look like this:**
-mkfifo  <div style="color:red">location_to_fifo_file</div> 
-gzip -c <location_to_fifo_file> location_to_gzipfile & **run it the backgroup **
-db2 "export to location_to_fifo_file of del select {listoffields} from table"
+* mkfifo  location_to_fifo_file
+* gzip -c <location_to_fifo_file> location_to_gzipfile & **run it the backgroup **
+* db2 "export to location_to_fifo_file of del select {listoffields} from table"
 ***
 snowsql -q '
-put file location_to_gzipfile 
+* put file location_to_gzipfile 
+* truncate the table if full load OR update the table if incremental 
+
 
  '
 
