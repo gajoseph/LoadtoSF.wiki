@@ -1,4 +1,4 @@
-This Project to to copy and move tables from DB2 luw to snowflake on a regular basis.. 
+This Project to copy and move tables from DB2 luw to snowflake on a regular basis.. 
 This steps involved are 
 1) Storing a list of tables that need to copied on a daily basis; the list could be infor where it is full copy of the table or a incremental copy based of a columns-- ideally a date colums 
 2) Data from Db2 luw will be copied using db2 Export 
