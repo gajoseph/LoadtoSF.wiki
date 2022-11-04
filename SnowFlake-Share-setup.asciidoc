@@ -1,0 +1,12 @@
+# Sharing Data w/ reader account 
+## Reader account [link](https://docs.snowflake.com/en/user-guide/data-sharing-reader-create.html)
+
+Reader accounts (formerly known as “read-only accounts”) enable providers to share data with consumers who are not already Snowflake customers, without requiring the consumers to become Snowflake customers.
+
+[%header,format=dsv]
+|===
+Description: Command: Comments
+List accounts: show managed accounts:  list name; region; locator
+create account: create managed account reader_acct11 admin_name = user1 , admin_password = 'Sdfed43da!44' , type = reader: creates an account->{"accountName"\:"FMB60287","loginUrl"\:"https://fmb60287.us-east-1.snowflakecomputing.com"}
+Delete an account: drop managed account reader_acct11  :READER_ACCT112 successfully dropped.
+|===
