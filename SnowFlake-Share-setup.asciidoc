@@ -51,3 +51,5 @@ Description~ Command~ Comments
 ~create virtual warehouses~ CREATE WAREHOUSE *asdwh* WITH WAREHOUSE_SIZE = 'XSMALL' WAREHOUSE_TYPE = 'STANDARD' AUTO_SUSPEND = 120 AUTO_RESUME = TRUE MIN_CLUSTER_COUNT = 1 MAX_CLUSTER_COUNT = 2 SCALING_POLICY = 'STANDARD';~
 ~create database~ create databse for ther shgare 
 |===
+
+more info [here](https://docs.snowflake.com/en/user-guide/data-sharing-reader-config.html)
