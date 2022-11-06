@@ -3,10 +3,51 @@
 
 Reader accounts (formerly known as “read-only accounts”) enable providers to share data with consumers who are not already Snowflake customers, without requiring the consumers to become Snowflake customers.
 
-[%header,format=dsv]
+[%header,separator=~]
 |===
-Description: Command: Comments
-List accounts: show managed accounts:  list name; region; locator
-create account: create managed account reader_acct11 admin_name = user1 , admin_password = 'Sdfed43da!44' , type = reader: creates an account->{"accountName"\:"FMB60287","loginUrl"\:"https://fmb60287.us-east-1.snowflakecomputing.com"}
-Delete an account: drop managed account reader_acct11  :READER_ACCT112 successfully dropped.
+Description~ Command~ Comments
+
+~List accounts~ show managed accounts~  list name; region; locator
+~create account~ create managed account reader_acct11 admin_name = user1 , admin_password = 'Sdfed43da!44' , type = reader~ creates an account->`{"accountName"\~"FMB60287","loginUrl"\:"https://fmb60287.us-east-1.snowflakecomputing.com"}`
+~Delete an account~ drop managed account reader_acct11  ~READER_ACCT112 successfully dropped.
+
+
+|===
+
+## SnowFlake share 
+[%header,separator=~]
+|===
+Description~ Command~ Comments
+
+~List shares~ show shares~  
+~create share~ create share GEorge_s; 
+
+#grant usage on db and schema 
+
+grant usage on database prd_Copy to share GEorge_s;
+
+grant usage on schema prd_Copy.bruke to share GEorge_s;
+
+grant select on table prd_Copy.bruke.tables to share GEorge_s; ~ sdhfglksd
+
+~Drop share~ *drop* share GEorge_s ~  
+~Describe share~ desc share GEorge_s~  list objects shared
+
+~Alter share~ alter share GEorge_s add accounts=BBB65460~  Add accounts 
+
+
+|===
+
+
+## Set on new reader account
+[%header,separator=~]
+|===
+Description~ Command~ Comments
+
+~login to reader account~ use the abve hyper link under create account~ 
+~create role~ create custom roles~ 
+~create users~ create custom users~
+~create Resource~monitor~
+~create virtual warehouses~ CREATE WAREHOUSE asdwh WITH WAREHOUSE_SIZE = 'XSMALL' WAREHOUSE_TYPE = 'STANDARD' AUTO_SUSPEND = 120 AUTO_RESUME = TRUE MIN_CLUSTER_COUNT = 1 MAX_CLUSTER_COUNT = 2 SCALING_POLICY = 'STANDARD';~
+~create database~ create databse for ther shgare 
 |===
