@@ -52,4 +52,4 @@ Description~ Command~ Comments
 ~create database~ create databse for ther shgare 
 |===
 
-more info [here](https://docs.snowflake.com/en/user-guide/data-sharing-reader-config.html)
+more info https://docs.snowflake.com/en/user-guide/data-sharing-reader-config.html:here
